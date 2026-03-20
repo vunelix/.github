@@ -67,11 +67,11 @@ Explore all 17 widgets → **[vunelix.com/widgets](https://vunelix.com/widgets)*
 
 | Tool | Link |
 |------|------|
-| Crypto Screener | [vunelix.com/screener/crypto](https://vunelix.com/crypto-coins-screener) |
-| Stock Screener | [vunelix.com/screener/stock](https://vunelix.com/stock-screener) |
-| Forex Screener | [vunelix.com/screener/forex](https://vunelix.com/forex-screener) |
-| Crypto Heatmap | [vunelix.com/heatmap/crypto](https://vunelix.com/crypto-heatmap) |
-| Stock Heatmap | [vunelix.com/heatmap/stock](https://vunelix.com/stock-heatmap) |
+| Crypto Screener | [vunelix.com/crypto-screener](https://vunelix.com/crypto-coins-screener) |
+| Stock Screener | [vunelix.com/stock-screener](https://vunelix.com/stock-screener) |
+| Forex Screener | [vunelix.com/forex-screener](https://vunelix.com/forex-screener) |
+| Crypto Heatmap | [vunelix.com/crypto-heatmap](https://vunelix.com/crypto-heatmap) |
+| Stock Heatmap | [vunelix.com/stock-heatmap](https://vunelix.com/stock-heatmap) |
 | Currency Converter | [vunelix.com/currency-converter](https://vunelix.com/currency-converter) |
 | Cross Rates | [vunelix.com/cross-rates](https://vunelix.com/currency-cross-rates) |
 | Advanced Chart | [vunelix.com/chart](https://vunelix.com/chart) |
@@ -87,7 +87,7 @@ Explore all 17 widgets → **[vunelix.com/widgets](https://vunelix.com/widgets)*
   <a href="https://www.instagram.com/vunelix"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
 </p>
 
-**Website** — [vunelix.com](https://vunelix.com) · **API** — [fcsapi.com](https://fcsapi.com) · **Email** — support@fcsapi.com
+**Website** — [vunelix.com](https://vunelix.com) · **API** — [fcsapi.com](https://fcsapi.com) · **Email** — support@vunelix.com
 
 ---
 
